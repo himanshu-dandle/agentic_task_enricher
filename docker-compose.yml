@@ -17,10 +17,8 @@ services:
   orchestrator:
     build: ./agent_orchestrator
     container_name: enricher-orchestrator
-    environment:
-      EMBEDDER_URL: http://embedder:8001
-      GEMINI_MODEL: gemini-1.5-flash
-      GEMINI_API_KEY: AIzaSyCjdFGUYrOxP9wfGMI9EkYWMqxLi4yvJT8
+    env_file:
+      - .env    # load variables from here
     depends_on:
       - embedder
     ports:
