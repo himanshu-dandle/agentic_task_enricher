@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+ data/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data & stores (keep CSVs if you want, but not huge/private)
+chroma_store/
+*.sqlite
+
+# Secrets
+.env
+
+# Streamlit cache
+.streamlit/

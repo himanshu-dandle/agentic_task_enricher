@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+chromadb
+pandas
+sentence-transformers
+python-dotenv
+tqdm
+httpx
+google-generativeai
+streamlit 
+requests
