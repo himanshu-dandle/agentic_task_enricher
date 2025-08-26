@@ -4,7 +4,7 @@ __pycache__/
 *.pyo
 *.pyd
 
- data/
+data/
 
 # Virtual envs
 .venv/
